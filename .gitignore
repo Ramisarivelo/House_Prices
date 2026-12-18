@@ -1,0 +1,30 @@
+# Jeux de données sous conditions Kaggle, archives d'origine et sorties individuelles
+/data/raw/
+/data/processed/
+/outputs/
+/archive/
+*.csv
+*.parquet
+*.zip
+*.tar
+*.joblib
+!models/house_prices.joblib
+
+# Environnements et caches
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+*.log
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
